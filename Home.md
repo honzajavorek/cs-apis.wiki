@@ -1,14 +1,14 @@
 Welcome to the cs-apis wiki!
 
-## Finanční služby
+### Finanční služby
 - [[Fio Banka]]
 
-## Sport
+### Sport
 - [[Česká basketbalová federace]]
 
-## Státní správa
+### Státní správa
 - [[Daňový portál MFČR]]
 - [[ARES]]
 
-## Zábava
+### Zábava
 - [[ČSFD]]
