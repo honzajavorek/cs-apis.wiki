@@ -1,5 +1,6 @@
 Neoficiální API k ČSFD.
 
-- http://www.csfdapi.cz/
+- http://csfdapi.cz/
+- https://github.com/Mikulas/csfd-api/
 - JSON, PHP
 - ČSFD, filmy, seriály, herci, režiséři
