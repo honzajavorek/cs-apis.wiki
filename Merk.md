@@ -9,7 +9,9 @@ Databáze obsahuje 100% firem a živnostníků:
  - Právní forma, ekonomická aktivita
 
 Zdarma 150 dotazů za měsíc, pak je potřeba placený účet v Merku. 
+ - https://www.merk.cz/api-strojovy-pristup/ 
 
+Dokumentace:
  - https://api.merk.cz/docs/
  - REST, JSON
  - databaze firem, ares, obchodni rejstrik, databaze podnikatelu, IČO, IČ, rejstřík, registr, firmy, podnikání
