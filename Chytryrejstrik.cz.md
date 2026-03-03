@@ -21,7 +21,7 @@ Autorizace probíhá přes token v HTTP hlavičce:
 * * /v1/profil/ICO
 
 
-## ## Ukázka volání (cURL)
+## Ukázka volání (cURL) ## 
 ``curl --request GET \
   --url "https://api.chytryrejstrik.cz/v1/profil/27082440" \
   --header "Authorization: Bearer API_TOKEN" \
