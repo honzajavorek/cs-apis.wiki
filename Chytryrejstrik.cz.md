@@ -11,6 +11,7 @@
 
 Jedním voláním získáte souhrn profilu subjektu: základní identifikaci (IČO/DIČ, název, právní forma, datum vzniku, CZ-NACE), sídlo, přehledové statistiky (kategorie obratu a zaměstnanců, počty poboček/vozidel/smluv/dotací), vybrané finance (aktiva, tržby, zisk, zadluženost), stav DPH, kritické rizikové signály, vybrané kontakty, statutáry a odkazy na detail profilu a sbírku listin.  ￼
 
+Firmy můžete také hledat, fulltextem nebo pomocí parametrů jako obrat, počet zaměstnanců, lokalita nebo obor.
 
 ## Autentizace ## 
 
@@ -19,7 +20,9 @@ Autorizace probíhá přes token v HTTP hlavičce:
 
 
 ## Endpointy ## 
-* * /v1/profil/ICO
+* * [/v1/profil](https://www.chytryrejstrik.cz/api#endpoint-profil)
+* * [/v1/hledani](https://www.chytryrejstrik.cz/api#endpoint-search)
+* * [/v1/filtr](https://www.chytryrejstrik.cz/api#endpoint-filtr)
 
 
 ## Ukázka volání (cURL) ## 
